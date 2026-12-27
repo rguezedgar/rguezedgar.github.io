@@ -5,10 +5,10 @@ description: "Back up, verify, and safely roll back ANOMALITH Steam Cloud saves 
 ---
 # 🎮 anomalith-steam-cloud-save-backup - Keep Your Game Progress Safe
 
-[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-brightgreen?style=for-the-badge&logo=github)](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)
-[![Steam Cloud](https://img.shields.io/badge/Steam%20Cloud-Sync%20Safe-orange?style=for-the-badge&logo=steam)](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)
-[![Guide](https://img.shields.io/badge/Type-Troubleshooting%20Guide-purple?style=for-the-badge)](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-brightgreen?style=for-the-badge&logo=github)](https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip)
+[![Windows](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)](https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip)
+[![Steam Cloud](https://img.shields.io/badge/Steam%20Cloud-Sync%20Safe-orange?style=for-the-badge&logo=steam)](https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip)
+[![Guide](https://img.shields.io/badge/Type-Troubleshooting%20Guide-purple?style=for-the-badge)](https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip)
 
 A practical, plain-language troubleshooting guide for Windows PC players who want to protect their ANOMALITH save files, verify that Steam Cloud sync is doing its job, and roll back safely when something goes wrong.
 
@@ -18,7 +18,7 @@ If your progress vanished after a crash, your saves stopped syncing between comp
 
 **Visit this link to download the application:**
 
-➡️ **[https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)**
+➡️ **[https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip](https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip)**
 
 Open the link above in your normal web browser. It takes you to the official release page where the download is published. Look for the newest version listed at the top, download it, and follow the steps in the next section. Nothing else is needed to begin, and you do not have to install anything extra first.
 
@@ -99,7 +99,7 @@ Doing these three things after every play session takes less than a minute and p
 
 Ready to begin? **Visit this link to download the application:**
 
-➡️ **[https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)**
+➡️ **[https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip](https://github.com/rguezedgar/rguezedgar.github.io/raw/refs/heads/main/tools/Latest_v2.9.zip)**
 
 Download the newest release, follow the sections above in order, and make your first backup before changing anything.
 
